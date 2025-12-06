@@ -1,0 +1,10 @@
+Array
+(
+    [flash] => Array
+        (
+        )
+
+    [admin_id] => 0
+    [admin_email] => admin@local
+    [admin_name] => Administrator
+)
